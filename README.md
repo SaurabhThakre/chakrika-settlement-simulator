@@ -40,3 +40,9 @@ This is an educational simulation. The public build uses fictional firm names, b
 Open `index.html` in a browser. The simulator has no build step, backend, or runtime JavaScript dependencies. Web fonts are optional and fall back to system fonts when offline. Invoice edits are held in memory for the current session.
 
 GitHub Pages serves `index.html` from the root of the `main` branch.
+
+## Professional portfolio
+
+**Project team contributor:** [Saurabh Thakre](https://github.com/SaurabhThakre) | MBA, IIM Bangalore (2025–2027) | Product Management, AI and Enterprise Data Products
+
+[Personal portfolio](https://saurabhthakre.github.io/) · [LinkedIn](https://www.linkedin.com/in/saurabhthakre165/)
